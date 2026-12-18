@@ -1,5 +1,6 @@
 package com.leonardodh.curriculo.service;
 
+import com.leonardodh.curriculo.dto.ProfileResponse;
 import com.leonardodh.curriculo.entity.Profile;
 import com.leonardodh.curriculo.repository.ProfileRepository;
 import org.springframework.stereotype.Service;
@@ -16,11 +17,27 @@ public class ProfileService {
         this.profileRepository = profileRepository;
     }
 
-    public List<Profile> findAll() {
-        return profileRepository.findAll();
+    public List<ProfileResponse> findAll() {
+        return profileRepository.findAll()
+                .stream()
+                .map(profile -> new ProfileResponse(
+                        profile.getId(),
+                        profile.getName(),
+                        profile.getTitle(),
+                        profile.getSummary(),
+                        profile.getGithubUrl()
+                ))
+                .toList();
     }
 
-    public Optional<Profile> findById(Long id) {
-        return profileRepository.findById(id);
+    public Optional<ProfileResponse> findById(Long id) {
+        return profileRepository.findById(id)
+                .map(profile -> new ProfileResponse(
+                        profile.getId(),
+                        profile.getName(),
+                        profile.getTitle(),
+                        profile.getSummary(),
+                        profile.getGithubUrl()
+                ));
     }
 }
