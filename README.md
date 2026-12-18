@@ -63,6 +63,27 @@ http://localhost:8080/swagger-ui/index.html
 
 ---
 
+## Evidências de execução
+
+Requisições executadas pelo Swagger UI com a aplicação rodando localmente.
+
+### Visão geral dos endpoints
+![Swagger UI com todos os endpoints](docs/images/01-swagger-overview.png)
+
+### GET `/profiles` — 200 OK
+![GET /profiles retornando o perfil](docs/images/02-get-profiles.png)
+
+### GET `/experiences/1` — 200 OK
+![GET /experiences/1 retornando uma experiência](docs/images/03-get-experience-by-id.png)
+
+### GET `/skills?category=API` — 200 OK
+![GET /skills filtrando por categoria](docs/images/04-get-skills-by-category.png)
+
+### GET `/experiences/999` — 404 Not Found
+![GET /experiences/999 retornando 404](docs/images/05-get-experience-not-found.png)
+
+---
+
 ## Endpoints disponíveis
 
 ### Perfil
