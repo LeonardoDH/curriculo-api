@@ -1,8 +1,10 @@
 # Currículo API
 
-API REST de currículo e portfólio profissional desenvolvida com Java e Spring Boot.
+Este é o meu currículo em formato de API.
 
-Permite que recrutadores e desenvolvedores consultem as informações profissionais de Leonardo Dimas diretamente pelo navegador, por meio do Swagger UI, sem necessidade de frontend.
+Em vez de abrir um PDF, você pode explorar minhas experiências, competências, projetos e idiomas pelo navegador. Com a aplicação rodando, é só abrir o Swagger UI e consultar o que quiser.
+
+O projeto foi feito com Java e Spring Boot e também mostra um pouco de como eu organizo e documento uma aplicação backend.
 
 ---
 
